@@ -1,8 +1,9 @@
-const express = require("express");
+// router.js
+const express = require('express');
 const router = express.Router();
 
-router.get("/", (req, res) => {
-  res.send({ response: "Server is up and running." }).status(200);
+router.get('/api/health', (req, res) => {
+  res.json({ response: 'Server is up and running.' });
 });
 
 module.exports = router;
