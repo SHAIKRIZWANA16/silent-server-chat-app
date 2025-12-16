@@ -11,6 +11,7 @@ A real-time **room-based chat application** built using **React** and **Node.js 
 * 🏠 Room-based communication
 * 🟢 Join / leave notifications
 * 🧘 Silent server (no bot or auto replies)
+
 * 💻 Responsive and clean UI
 
 ---
@@ -159,3 +160,9 @@ This project is open source and available under the **MIT License**.
 ---
 
 ⭐ If you like this project, don’t forget to star the repository!
+
+
+
+
+
+
